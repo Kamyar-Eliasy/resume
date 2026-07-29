@@ -3,35 +3,40 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>کامیار الیاسی | DevOps</title>
+    <title>کامیار الیاسی | جونیور دواپس و لینوکس ادمین</title>
     
-    <!-- Font Awesome for professional icons -->
+    <!-- Meta Tags for SEO -->
+    <meta name="description" content="رزومه تعاملی کامیار الیاسی - جونیور دواپس، لینوکس ادمین با مدرک LPIC-2، مسلط به Docker، Git، Python و Bash">
+    <meta name="keywords" content="DevOps, Linux, Docker, Git, Python, Bash, Resume, Kamyar Elyasi, Junior DevOps">
+    <meta name="author" content="Kamyar Elyasi">
+    <meta property="og:title" content="Kamyar Elyasi | Junior DevOps Engineer">
+    <meta property="og:description" content="رزومه تعاملی کامیار الیاسی - متخصص دواپس و لینوکس">
+    <meta property="og:type" content="website">
+    
+    <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     
     <style>
         /* ====================================================
-                   CSS VARIABLES & RESET - NEW PROFESSIONAL COLORS
-                   ==================================================== */
+           CSS VARIABLES & RESET
+        ==================================================== */
         :root {
-            /* New Color Palette - Blue-Purple Theme */
-            --bg-primary: #f4f6fb;          /* طوسی-آبی بسیار روشن */
+            --bg-primary: #f4f6fb;
             --bg-secondary: #ffffff;
             --bg-card: #ffffff;
             --bg-hover: #eef2ff;
-            --text-primary: #0f172a;        /* آبی-تیره مایل به مشکی */
+            --text-primary: #0f172a;
             --text-secondary: #334155;
             --text-muted: #64748b;
             
-            --accent: #4f46e5;              /* آبی-بنفش - رنگ اصلی */
+            --accent: #4f46e5;
             --accent-dark: #4338ca;
             --accent-glow: rgba(79, 70, 229, 0.12);
             --accent-light: #eef2ff;
             
-            --gradient-start: #1e3a8a;      /* آبی نفتی */
-            --gradient-end: #4f46e5;        /* آبی-بنفش */
+            --gradient-start: #1e3a8a;
+            --gradient-end: #4f46e5;
             --gradient: linear-gradient(135deg, var(--gradient-start), var(--gradient-end));
-            
-            --secondary-color: #d946ef;     /* صورتی-بنفش برای المان‌های خاص */
             
             --border-color: #e2e8f0;
             --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.06);
@@ -41,9 +46,8 @@
             --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
         }
 
-        /* Dark Mode - with new colors */
         [data-theme="dark"] {
-            --bg-primary: #0b1124;          /* آبی-تیره بسیار عمیق */
+            --bg-primary: #0b1124;
             --bg-secondary: #111c3a;
             --bg-card: #111c3a;
             --bg-hover: #1a2744;
@@ -51,7 +55,7 @@
             --text-secondary: #cbd5e1;
             --text-muted: #94a3b8;
             
-            --accent: #818cf8;              /* آبی-بنفش روشن‌تر برای شب */
+            --accent: #818cf8;
             --accent-dark: #4f46e5;
             --accent-glow: rgba(129, 140, 248, 0.12);
             --accent-light: #1e293b;
@@ -77,16 +81,10 @@
             min-height: 100vh;
         }
 
-        /* ====================================================
-                   SCROLLBAR
-                   ==================================================== */
         ::-webkit-scrollbar { width: 8px; }
         ::-webkit-scrollbar-track { background: var(--bg-primary); }
         ::-webkit-scrollbar-thumb { background: var(--accent); border-radius: 4px; }
 
-        /* ====================================================
-                   CONTAINER
-                   ==================================================== */
         .container {
             max-width: 1200px;
             margin: 0 auto;
@@ -94,8 +92,8 @@
         }
 
         /* ====================================================
-                   HEADER / NAVBAR
-                   ==================================================== */
+           NAVBAR
+        ==================================================== */
         .navbar {
             position: sticky;
             top: 0;
@@ -169,6 +167,7 @@
             display: flex;
             align-items: center;
             gap: 8px;
+            text-decoration: none;
         }
 
         .btn-primary:hover {
@@ -177,8 +176,8 @@
         }
 
         /* ====================================================
-                   HERO SECTION
-                   ==================================================== */
+           HERO
+        ==================================================== */
         .hero {
             padding: 60px 0 40px;
         }
@@ -194,7 +193,6 @@
             transition: var(--transition);
         }
 
-        /* Updated gradient line and glow */
         .hero-card::before {
             content: '';
             position: absolute;
@@ -248,12 +246,6 @@
             margin-bottom: 4px;
         }
 
-        .hero-title .highlight {
-            background: var(--gradient);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-        }
-
         .hero-title-text {
             display: inline-block;
         }
@@ -269,7 +261,7 @@
             margin-left: 8px;
         }
 
-        /* ===== About Me ===== */
+        /* About Me */
         .about-me {
             background: var(--bg-hover);
             border: 1px solid var(--border-color);
@@ -378,7 +370,6 @@
         }
 
         .hero-actions .btn-primary {
-            text-decoration: none;
             padding: 12px 32px;
             font-size: 1rem;
         }
@@ -399,8 +390,8 @@
         }
 
         /* ====================================================
-                   SKILLS SECTION
-                   ==================================================== */
+           SKILLS
+        ==================================================== */
         .section {
             padding: 40px 0;
         }
@@ -432,7 +423,6 @@
             gap: 24px;
         }
 
-        /* ===== Skill Card ===== */
         .skill-card {
             background: var(--bg-card);
             border: 1px solid var(--border-color);
@@ -444,7 +434,6 @@
             overflow: hidden;
         }
 
-        /* Updated gradient line on cards */
         .skill-card::before {
             content: '';
             position: absolute;
@@ -485,56 +474,11 @@
         }
 
         .skill-card-title .skill-icon {
-            font-size: 1.8rem;
+            font-size: 1.3rem;
             line-height: 1;
-            width: 40px;
+            width: 32px;
             text-align: center;
-        }
-
-        /* Updated badge colors to match new palette */
-        .skill-level-badge {
-            font-size: 0.8rem;
-            padding: 4px 18px;
-            border-radius: 20px;
-            font-weight: 600;
-            white-space: nowrap;
-        }
-
-        .skill-level-badge.professional {
-            background: var(--accent-light);
-            color: var(--accent-dark);
-        }
-
-        .skill-level-badge.intermediate {
-            background: #fef3c7;
-            color: #d97706;
-        }
-
-        .skill-level-badge.good {
-            background: #d1fae5;
-            color: #059669;
-        }
-
-        .skill-level-badge.learning {
-            background: #fce4ec;
-            color: #dc2626;
-        }
-
-        [data-theme="dark"] .skill-level-badge.professional {
-            background: #1e293b;
-            color: #818cf8;
-        }
-        [data-theme="dark"] .skill-level-badge.intermediate {
-            background: #3d2e1a;
-            color: #fbbf24;
-        }
-        [data-theme="dark"] .skill-level-badge.good {
-            background: #1a3d2e;
-            color: #34d399;
-        }
-        [data-theme="dark"] .skill-level-badge.learning {
-            background: #3d1a1a;
-            color: #f87171;
+            color: var(--accent);
         }
 
         .skill-card-body {
@@ -615,8 +559,8 @@
         }
 
         /* ====================================================
-                   FOOTER - Updated with LinkedIn
-                   ==================================================== */
+           FOOTER
+        ==================================================== */
         footer {
             text-align: center;
             padding: 40px 0 30px;
@@ -654,8 +598,8 @@
         }
 
         /* ====================================================
-                   RESPONSIVE
-                   ==================================================== */
+           RESPONSIVE
+        ==================================================== */
         @media (max-width: 968px) {
             .hero-grid {
                 grid-template-columns: 1fr;
@@ -705,6 +649,47 @@
             .skill-card { padding: 20px; }
             .about-me { padding: 12px 16px; }
         }
+
+        /* ====================================================
+           PRINT STYLES
+        ==================================================== */
+        @media print {
+            .navbar {
+                position: static !important;
+                border-bottom: 2px solid #4f46e5 !important;
+            }
+            .btn-primary, .btn-icon {
+                display: none !important;
+            }
+            .hero-card {
+                box-shadow: none !important;
+                border: 1px solid #ddd !important;
+            }
+            .skill-card {
+                break-inside: avoid;
+                box-shadow: none !important;
+                border: 1px solid #ddd !important;
+            }
+            .skill-card:hover {
+                transform: none !important;
+            }
+            .about-me {
+                cursor: default !important;
+            }
+            .about-me-body {
+                max-height: 300px !important;
+            }
+            .about-me .chevron {
+                display: none !important;
+            }
+            body {
+                background: #fff !important;
+                color: #000 !important;
+            }
+            .hero-card::after {
+                display: none !important;
+            }
+        }
     </style>
 </head>
 <body>
@@ -721,6 +706,9 @@
                 </button>
                 <button class="btn-icon" id="themeToggle" title="تغییر مود">
                     <i class="fas fa-moon"></i>
+                </button>
+                <button class="btn-primary" id="printResume" title="پرینت / PDF">
+                    <i class="fas fa-print"></i> <span data-fa="پرینت" data-en="Print">پرینت</span>
                 </button>
                 <button class="btn-primary" id="downloadResume">
                     <i class="fas fa-download"></i> <span data-fa="دانلود رزومه" data-en="Download Resume">دانلود رزومه</span>
@@ -747,12 +735,12 @@
                         </h1>
                         <p class="hero-subtitle">
                             <i class="fas fa-terminal"></i>
-                            <span class="hero-title-text" data-fa="DevOps" data-en="DevOps">
-                                DevOps
+                            <span class="hero-title-text" data-fa="جونیور دواپس | لینوکس ادمین" data-en="Junior DevOps | Linux Administrator">
+                                جونیور دواپس | لینوکس ادمین
                             </span>
                         </p>
 
-                        <!-- About Me - UPDATED TEXT -->
+                        <!-- About Me -->
                         <div class="about-me" id="aboutMe">
                             <div class="about-me-header" onclick="toggleAbout()">
                                 <h3><i class="fas fa-user-astronaut"></i> <span data-fa="درباره من" data-en="About Me">درباره من</span></h3>
@@ -761,20 +749,15 @@
                             <div class="about-me-body">
                                 <div class="about-me-body-inner">
                                     <i class="fas fa-quote-right"></i>
-                                    <span data-fa="علاقه‌مند به حوزه دواپس. با دقت بالا در جزئیات، توانایی حل مسئله و علاقه به خودکارسازی. توانایی همکاری مؤثر بین تیم‌های توسعه و عملیات برای ارائه زیرساخت قابل اعتماد و مقیاس‌پذیر." 
-                                          data-en="Passionate about DevOps. High attention to detail, problem-solving skills, and a passion for automation. Proven ability to collaborate effectively between development and operations teams to deliver reliable and scalable infrastructure.">
-                                        علاقه‌مند به حوزه دواپس. با دقت بالا در جزئیات، توانایی حل مسئله و علاقه به خودکارسازی. توانایی همکاری مؤثر بین تیم‌های توسعه و عملیات برای ارائه زیرساخت قابل اعتماد و مقیاس‌پذیر.
+                                    <span data-fa="مهندس دواپس خودآموخته با بیش از ۱۰ پروژه‌ی عملی در لینوکس، داکر، گیت و اتومیشن. مسلط به مدیریت سرورهای لینوکس، کانتینری‌سازی و اسکریپت‌نویسی. به دنبال موقعیت کارآموزی یا جونیور در محیطی حرفه‌ای برای یادگیری و رشد بیشتر." 
+                                          data-en="A self-taught DevOps Engineer with practical experience across 10+ projects in Linux, Docker, Git, and automation. Skilled in Linux server administration, containerization, and shell scripting. Currently looking for an internship or junior-level role in a professional setting where I can continue learning and develop my skills further.">
+                                       مهندس دواپس خودآموخته با بیش از ۱۰ پروژه‌ی عملی در لینوکس، داکر، گیت و اتومیشن. مسلط به مدیریت سرورهای لینوکس، کانتینری‌سازی و اسکریپت‌نویسی. به دنبال موقعیت کارآموزی یا جونیور در محیطی حرفه‌ای برای یادگیری و رشد بیشتر.
                                     </span>
                                 </div>
                             </div>
                         </div>
 
                         <div class="hero-info-grid">
-                            <div class="hero-info-item">
-                                <i class="fas fa-calendar-alt"></i>
-                                <strong data-fa="تولد:" data-en="Born:">تولد:</strong>
-                                <span data-fa="۱۳۸۵" data-en="2006">۱۳۸۵</span>
-                            </div>
                             <div class="hero-info-item">
                                 <i class="fas fa-map-marker-alt"></i>
                                 <strong data-fa="محل:" data-en="Location:">محل:</strong>
@@ -787,7 +770,7 @@
                             </div>
                             <div class="hero-info-item">
                                 <i class="fas fa-phone"></i>
-                                <span>۰۹۱۳۷۸۱۶۶۸۰</span>
+                                <span data-fa="۰۹۱۳۷۸۱۶۶۸۰" data-en="+989137816680">+989137816680</span>
                             </div>
                             <div class="hero-info-item">
                                 <i class="fas fa-envelope"></i>
@@ -796,7 +779,7 @@
                         </div>
 
                         <div class="hero-actions">
-                            <a href="tel:09137816680" class="btn-primary">
+                            <a href="tel:+989137816680" class="btn-primary">
                                 <i class="fas fa-phone"></i> <span data-fa="تماس" data-en="Call">تماس</span>
                             </a>
                             <a href="mailto:elyasikamyar27@gmail.com" class="btn-primary btn-outline">
@@ -830,7 +813,7 @@
     </section>
 
     <!-- ====================================================
-    FOOTER - Updated with LinkedIn
+    FOOTER
     ==================================================== -->
     <footer>
         <div class="container">
@@ -860,20 +843,21 @@
             'use strict';
 
             // ================================================
-            // DATA
+            // DATA - حرفه‌ای با آیکون‌های Font Awesome
             // ================================================
             const SKILLS_DATA = [{
                 "id": "s1",
-                "name": "Linux",
-                "icon": "🐧",
-                "level": "حرفه‌ای",
+                "name": "Linux Administration",
+                "icon": "fa-brands fa-linux",
                 "tags": [
+                    "Ubuntu • CentOS • RHEL",
                     "User & Group Management",
                     "Storage Management",
                     "Process Management",
                     "Package Management",
                     "Network Configuration",
-                    "Security Hardening"
+                    "Security Hardening",
+                    "SSH Configuration"
                 ],
                 "projects": [
                     "Linux Server Setup & Configuration",
@@ -882,52 +866,24 @@
                 ]
             }, {
                 "id": "s2",
-                "name": "Windows Server",
-                "icon": "🪟",
-                "level": "متوسط",
+                "name": "Docker",
+                "icon": "fa-brands fa-docker",
                 "tags": [
-                    "Active Directory",
-                    "DNS",
-                    "DHCP"
+                    "Docker Image",
+                    "Container",
+                    "Dockerfile",
+                    "Docker Compose",
+                    "Volume Management"
                 ],
-                "projects": []
+                "projects": [
+                    "Multi-service Lab with Docker Compose (Nginx, Flask, Python)",
+                    "Containerized Python App with Custom Dockerfile",
+                    "Volume Persistence & Service Orchestration"
+                ]
             }, {
                 "id": "s3",
-                "name": "Python",
-                "icon": "🐍",
-                "level": "حرفه‌ای",
-                "tags": [
-                    "OOP Programming",
-                    "Automation Scripts",
-                    "API Integration",
-                    "os / sys / subprocess"
-                ],
-                "projects": [
-                    "System Automation Scripts",
-                    "Command Line Tools"
-                ]
-            }, {
-                "id": "s4",
-                "name": "Bash Scripting",
-                "icon": "📜",
-                "level": "خوب",
-                "tags": [
-                    "Loops & Conditionals",
-                    "Cron Jobs",
-                    "System Administration",
-                    "File Processing",
-                    "Automation"
-                ],
-                "projects": [
-                    "Update Automation Scripts",
-                    "Automated Reporting Tools",
-                    "Log Management System"
-                ]
-            }, {
-                "id": "s5",
-                "name": "Git",
-                "icon": "🔀",
-                "level": "حرفه‌ای",
+                "name": "Git & Version Control",
+                "icon": "fa-brands fa-git-alt",
                 "tags": [
                     "Branching",
                     "Merging",
@@ -937,31 +893,45 @@
                     "Conflict Resolution"
                 ],
                 "projects": [
-                    "Personal Project Version Control",
-                    "Team Collaboration on GitHub",
-                    "Git Lab Project Management"
+                    "Collaborated via GitHub for open-source-style projects",
+                    "Handled pull requests, code reviews, and merge conflicts",
+                    "Git Workflow Simulation (feature/develop/main)"
+                ]
+            }, {
+                "id": "s4",
+                "name": "Python Programming",
+                "icon": "fa-brands fa-python",
+                "tags": [
+                    "OOP Programming",
+                    "Automation Scripts",
+                    "API Integration",
+                    "os / sys / subprocess"
+                ],
+                "projects": [
+                    "System Automation Scripts",
+                    "CLI Tools for Monitoring (Disk, Memory, Services)",
+                    "Task Automation with Cron"
+                ]
+            }, {
+                "id": "s5",
+                "name": "Bash Scripting",
+                "icon": "fa-solid fa-terminal",
+                "tags": [
+                    "Loops & Conditionals",
+                    "Cron Jobs",
+                    "System Administration",
+                    "File Processing",
+                    "Automation"
+                ],
+                "projects": [
+                    "System Update & Log Rotation Scripts",
+                    "Automated Reporting Tools",
+                    "Backup Automation with Cron"
                 ]
             }, {
                 "id": "s6",
-                "name": "Docker",
-                "icon": "🐳",
-                "level": "در حال یادگیری",
-                "tags": [
-                    "Docker Image",
-                    "Container",
-                    "Dockerfile",
-                    "Docker Compose",
-                    "Volume Management"
-                ],
-                "projects": [
-                    "Personal Lab Environment Setup",
-                    "Simple Service Containerization"
-                ]
-            }, {
-                "id": "s7",
                 "name": "Networking",
-                "icon": "🌐",
-                "level": "خوب",
+                "icon": "fa-solid fa-network-wired",
                 "tags": [
                     "TCP/IP",
                     "Routing",
@@ -973,13 +943,25 @@
                 ],
                 "projects": [
                     "Network Lab Scenarios Design",
-                    "Connectivity Troubleshooting"
+                    "Connectivity Troubleshooting & Analysis"
+                ]
+            }, {
+                "id": "s7",
+                "name": "Windows Server",
+                "icon": "fa-brands fa-windows",
+                "tags": [
+                    "Active Directory",
+                    "DNS",
+                    "DHCP"
+                ],
+                "projects": [
+                    "Active Directory Structure Design",
+                    "DNS & DHCP Configuration"
                 ]
             }, {
                 "id": "s8",
-                "name": "Web Development",
-                "icon": "🌍",
-                "level": "خوب",
+                "name": "Web Technologies",
+                "icon": "fa-solid fa-code",
                 "tags": [
                     "HTML5",
                     "CSS3",
@@ -990,7 +972,7 @@
                 ],
                 "projects": [
                     "Personal Portfolio Website",
-                    "Interactive Resume Page",
+                    "Interactive Resume Page (this site!)",
                     "Front-end Development Projects"
                 ]
             }];
@@ -1009,6 +991,7 @@
             const langToggle = document.getElementById('langToggle');
             const langLabel = document.getElementById('langLabel');
             const downloadResume = document.getElementById('downloadResume');
+            const printResume = document.getElementById('printResume');
 
             // ================================================
             // ABOUT TOGGLE
@@ -1019,46 +1002,30 @@
             };
 
             // ================================================
-            // UTILITY FUNCTIONS
-            // ================================================
-            function getLevelClass(level) {
-                if (level === 'حرفه‌ای') return 'professional';
-                if (level === 'خوب') return 'good';
-                if (level === 'متوسط') return 'intermediate';
-                return 'learning';
-            }
-
-            function getLevelEn(level) {
-                const map = { 'حرفه‌ای': 'Professional', 'خوب': 'Good', 'متوسط': 'Intermediate', 'در حال یادگیری': 'Learning' };
-                return map[level] || level;
-            }
-
-            // ================================================
             // RENDER
             // ================================================
             function renderSkills() {
                 if (!skillsContainer) return;
 
                 skillsContainer.innerHTML = SKILLS_DATA.map((skill) => {
-                    const levelClass = getLevelClass(skill.level);
-                    const levelDisplay = currentLang === 'fa' ? skill.level : getLevelEn(skill.level);
-
                     const tagsHtml = skill.tags.map(t => 
                         `<span class="skill-tag">${t}</span>`
                     ).join('');
 
-                    const projectsHtml = skill.projects.map(p => 
-                        `<li>${p}</li>`
-                    ).join('');
+                    const projectsHtml = skill.projects.length > 0 ? 
+                        skill.projects.map(p => `<li>${p}</li>`).join('') :
+                        '<li style="color:var(--text-muted);font-style:italic;">—</li>';
+
+                    // آیکون Font Awesome
+                    const iconHtml = skill.icon ? `<i class="${skill.icon}"></i>` : '';
 
                     return `
                         <div class="skill-card" data-id="${skill.id}">
                             <div class="skill-card-header">
                                 <div class="skill-card-title">
-                                    <span class="skill-icon">${skill.icon || '🛠️'}</span>
+                                    <span class="skill-icon">${iconHtml}</span>
                                     <span>${skill.name}</span>
                                 </div>
-                                <span class="skill-level-badge ${levelClass}">${levelDisplay}</span>
                             </div>
                             <div class="skill-card-body">
                                 <h4><i class="fas fa-check-circle"></i> <span data-fa="مهارت‌ها" data-en="Skills">مهارت‌ها</span></h4>
@@ -1081,16 +1048,6 @@
                     if (el.closest('.navbar')) return;
                     const text = currentLang === 'fa' ? el.getAttribute('data-fa') : el.getAttribute('data-en');
                     if (text) el.textContent = text;
-                });
-
-                // Update skill level badges
-                document.querySelectorAll('.skill-card').forEach((card, index) => {
-                    const badge = card.querySelector('.skill-level-badge');
-                    if (badge && SKILLS_DATA[index]) {
-                        const skill = SKILLS_DATA[index];
-                        badge.textContent = currentLang === 'fa' ? skill.level : getLevelEn(skill.level);
-                        badge.className = 'skill-level-badge ' + getLevelClass(skill.level);
-                    }
                 });
 
                 langLabel.textContent = currentLang === 'fa' ? 'فا' : 'EN';
@@ -1155,6 +1112,13 @@
             }
 
             // ================================================
+            // PRINT
+            // ================================================
+            function printResumeHandler() {
+                window.print();
+            }
+
+            // ================================================
             // INIT
             // ================================================
             function init() {
@@ -1182,10 +1146,11 @@
                 });
 
                 downloadResume.addEventListener('click', downloadResumeHTML);
+                printResume.addEventListener('click', printResumeHandler);
 
                 console.log('🚀 Resume loaded successfully');
                 console.log('📊 Skills loaded:', SKILLS_DATA.length);
-                console.log('🎨 New professional color palette applied!');
+                console.log('🎨 Professional design with Font Awesome icons!');
             }
 
             if (document.readyState === 'loading') {
